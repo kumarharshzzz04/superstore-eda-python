@@ -1,4 +1,4 @@
-##Superstore Sales EDA (Python)
+#Superstore Sales EDA (Python)
 
 Project Overview
 
